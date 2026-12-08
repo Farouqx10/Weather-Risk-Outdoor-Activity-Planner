@@ -119,7 +119,7 @@ p, label {
 """, unsafe_allow_html=True)
 
 weather_client = WeatherClient()
-analyzer = ActivityRiskAnalyzer(api_key = "AIzaSyBQ4C4ocPPgbCwqM5TkVDJfqHabEf5vngc")
+analyzer = ActivityRiskAnalyzer(api_key = "AIzaSyAzOaTGYht8LNBA254MaqRwzsr1tRRUFyQ")
 recommender = RecommendationEngine()
 
 tab1, tab2, tab3 = st.tabs(["🌤 Analyzer", "📜 History", "⭐ Favourites"])
